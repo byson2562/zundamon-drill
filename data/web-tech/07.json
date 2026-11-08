@@ -5,9 +5,15 @@
   "chapter_title": "7章　Webセキュリティ（攻撃の原理と守りの定石）",
   "questions": [
     {
-      "type": "fill",
-      "q": "この章の攻撃に通底する原理は「データとして渡したつもりのものが、［　　　］として実行される」。［　　　］に入る言葉は？",
-      "accept": ["コード", "code", "プログラム", "こーど"],
+      "type": "choice",
+      "q": "この章の攻撃に通底する原理として、本文が挙げているのはどれ？",
+      "choices": [
+        "パスワードが短いと総当たりで破られる",
+        "暗号化していない通信は盗聴される",
+        "データとして渡したつもりのものが、コードとして実行される",
+        "サーバーのバージョンが古いと既知の脆弱性を突かれる"
+      ],
+      "answer": 2,
       "explain": "SQLインジェクションでは攻撃者の入力がSQLの文法の一部として、XSSではHTMLの一部（スクリプト）として実行されます。この原理を押さえておくと、新しい攻撃の名前を聞いても「どの原理の変種か」で整理できます。",
       "ref": "7.1"
     },
@@ -47,7 +53,12 @@
     {
       "type": "choice",
       "q": "「よそのサイト発のPOSTにはCookieを添付しない」ことでCSRFの防壁になるCookieの属性はどれ？",
-      "choices": ["HttpOnly", "Secure", "Max-Age", "SameSite=Lax"],
+      "choices": [
+        "HttpOnly",
+        "Secure",
+        "Max-Age",
+        "SameSite=Lax"
+      ],
       "answer": 3,
       "explain": "SameSite=Lax（現在のブラウザの既定値）なら、よそのサイト発のPOSTにはCookieが添付されません。HttpOnly はJavaScriptから読めなくする属性（XSS対策）、Secure はHTTPSでしか送らない属性です。CSRFトークンと組み合わせ、状態を変える操作をGETにしないのも大事です。",
       "ref": "7.3"
