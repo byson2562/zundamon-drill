@@ -40,7 +40,7 @@
       "q": "サービス監視の定番セット「RED メソッド」の3つの指標はどれ？",
       "choices": ["Rate（リクエスト数）・Errors（エラー率）・Duration（応答時間）", "Request・Error・Database", "Resource・Event・Disk", "Region・Environment・Deploy"],
       "answer": 0,
-      "explain": "APM の Services 画面には、サービスごとのリクエスト数・エラー率・レイテンシーが自動で集計されています。7章の SLO でも主役になる指標です。",
+      "explain": "APM の Service タブには、サービスごとのリクエスト数・エラー率・レイテンシーが自動で集計されています。7章の SLO でも主役になる指標です。",
       "ref": "6.4"
     },
     {
